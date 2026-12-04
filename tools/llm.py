@@ -3,7 +3,7 @@ import hashlib, json, os, re, time, urllib.request
 
 PROVIDERS = {
     "deepseek": ("DEEPSEEK_API_KEY", "https://api.deepseek.com", "deepseek-flash"),
-    "minimax": ("MINIMAX_API_KEY", "https://api.minimaxi.com/v1", "MiniMax-M3.1-Flash"),
+    "minimax": ("MINIMAX_API_KEY", "https://api.minimaxi.com/v1", "MiniMax-M4"),
     "glm": ("GLM_API_KEY", "https://open.bigmodel.cn/api/coding/paas/v4", "glm-5.3-flash"),
 }
 
